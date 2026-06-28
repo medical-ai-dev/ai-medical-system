@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Medical System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        .hero{
+            text-align:center;
+            color:white;
+            margin-top:120px;
+        }
+
+        .hero h1{
+            font-size:40px;
+        }
+
+        .btn{
+            padding:12px 20px;
+            margin:10px;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        .login{background:green; color:white;}
+        .register{background:blue; color:white;}
+    </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <div class="hero">
+
+        <h1>🏥 AI Medical Disease Prediction System</h1>
+
+        <p>Predict diseases using AI-based logic system</p>
+
+        <br>
+
+        <a href="/login">
+            <button class="btn login">Login</button>
+        </a>
+
+        <a href="/register">
+            <button class="btn register">Register</button>
+        </a>
+
+        <br><br>
+
+        <a href="/about"><button class="btn">About</button></a>
+        <a href="/contact"><button class="btn">Contact</button></a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

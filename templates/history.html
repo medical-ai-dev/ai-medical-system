@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction History</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        .container-box{
+            max-width:1000px;
+            margin:auto;
+            color:white;
+            text-align:center;
+        }
+
+        table{
+            width:100%;
+            margin-top:20px;
+            border-collapse:collapse;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius:10px;
+            overflow:hidden;
+        }
+
+        th, td{
+            padding:12px;
+            border-bottom:1px solid rgba(255,255,255,0.2);
+            text-align:center;
+            color:white;
+        }
+
+        th{
+            background: rgba(0,0,0,0.4);
+        }
+
+        tr:hover{
+            background: rgba(255,255,255,0.1);
+        }
+
+        .btn{
+            padding:10px 15px;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+            margin:5px;
+        }
+
+        .blue{background:blue; color:white;}
+        .green{background:green; color:white;}
+        .red{background:red; color:white;}
+    </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container-box">
+
+    <h1>📜 Prediction History</h1>
+
+    {% if predictions %}
+
+    <table>
+
+        <tr>
+            <th>Disease</th>
+            <th>Result</th>
+            <th>Score</th>
+        </tr>
+
+        {% for p in predictions %}
+        <tr>
+            <td>{{ p[0] }}</td>
+            <td>{{ p[1] }}</td>
+            <td>{{ p[2] }}%</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+    {% else %}
+        <h3>No history found</h3>
+    {% endif %}
+
+    <br>
+
+    <a href="/dashboard"><button class="btn blue">Dashboard</button></a>
+    <a href="/download_report"><button class="btn green">Download PDF</button></a>
+    <a href="/logout"><button class="btn red">Logout</button></a>
+
+</div>
+
+</div>
+
+</body>
+</html>

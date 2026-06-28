@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="overlay">
+<div class="container">
+
+```
+<h1>📋 Prediction Result</h1>
+
+{% if "High" in prediction %}
+    <h2 style="color:red;">{{ prediction }}</h2>
+{% else %}
+    <h2 style="color:lightgreen;">{{ prediction }}</h2>
+{% endif %}
+
+<h3>Risk Score: {{ score }}%</h3>
+
+{% if score >= 70 %}
+    <p>⚠️ High Risk - Consult a Doctor Immediately</p>
+{% else %}
+    <p>✅ Low Risk - Stay Healthy</p>
+{% endif %}
+
+<br><br>
+
+<a href="/dashboard">
+    <button>Dashboard</button>
+</a>
+
+<a href="/">
+    <button>Home</button>
+</a>
+```
+
+</div>
+</div>
+
+</body>
+</html>

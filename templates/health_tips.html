@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Health Tips</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial;
+            background:#0f172a;
+            color:white;
+        }
+
+        .container{
+            padding:30px;
+            text-align:center;
+        }
+
+        h1{
+            color:#60a5fa;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+            gap:20px;
+            margin-top:30px;
+        }
+
+        .card{
+            background:rgba(255,255,255,0.08);
+            padding:20px;
+            border-radius:12px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:scale(1.05);
+            background:rgba(255,255,255,0.15);
+        }
+
+        h3{
+            color:#38bdf8;
+        }
+
+        a{
+            display:inline-block;
+            margin-top:20px;
+            color:white;
+            text-decoration:none;
+            background:red;
+            padding:10px 15px;
+            border-radius:8px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🧠 AI Health Tips</h1>
+    <p>Personalized health suggestions for each disease</p>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>🩸 Diabetes</h3>
+            <p>✔ Avoid sugar<br>✔ Walk daily 30 min<br>✔ Monitor glucose regularly</p>
+        </div>
+
+        <div class="card">
+            <h3>❤️ Heart</h3>
+            <p>✔ Reduce salt<br>✔ Avoid fried food<br>✔ Exercise daily</p>
+        </div>
+
+        <div class="card">
+            <h3>🧪 Kidney</h3>
+            <p>✔ Drink enough water<br>✔ Avoid high protein diet<br>✔ Limit salt intake</p>
+        </div>
+
+        <div class="card">
+            <h3>🫀 Liver</h3>
+            <p>✔ Avoid alcohol<br>✔ Eat fresh fruits<br>✔ Avoid oily food</p>
+        </div>
+
+        <div class="card">
+            <h3>🫁 Lung</h3>
+            <p>✔ Stop smoking<br>✔ Breathing exercises<br>✔ Avoid pollution</p>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Parkinson's</h3>
+            <p>✔ Light exercise<br>✔ Physiotherapy<br>✔ Stress control</p>
+        </div>
+
+    </div>
+
+    <a href="/dashboard">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

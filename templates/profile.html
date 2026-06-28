@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile Edit</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial;
+            background:#0f172a;
+            color:white;
+        }
+
+        .container{
+            width:400px;
+            margin:80px auto;
+            padding:20px;
+            background:rgba(255,255,255,0.1);
+            border-radius:10px;
+        }
+
+        h2{
+            text-align:center;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border:none;
+            border-radius:5px;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            background:#2563eb;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#1d4ed8;
+        }
+
+        a{
+            display:block;
+            text-align:center;
+            margin-top:10px;
+            color:white;
+            text-decoration:none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>👤 Edit Profile</h2>
+
+    <form method="POST">
+
+        <input type="text" name="username" value="{{ user[1] }}" placeholder="Username" required>
+
+        <input type="email" name="email" value="{{ user[2] }}" placeholder="Email" required>
+
+        <input type="password" name="password" placeholder="New Password (optional)">
+
+        <button type="submit">Update Profile</button>
+
+    </form>
+
+    <a href="/dashboard">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>
